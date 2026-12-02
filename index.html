@@ -1,0 +1,607 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dra. Amanda Cavalini | Implantes Dentários em Londrina/PR</title>
+<meta name="description" content="Implantes dentários em Londrina/PR com a Dra. Amanda Cavalini, CRO/PR 25931. Avaliação, plano de tratamento e acompanhamento direto pelo WhatsApp.">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500&family=Mulish:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --deep:#0A1C2E;
+  --deep-2:#0D2438;
+  --panel:#12314E;
+  --coral:#F26D4F;
+  --coral-soft:#FF9E85;
+  --coral-pale:#FDEEE9;
+  --ivory:#FAF6EF;
+  --paper:#FFFDF9;
+  --ink:#17242F;
+  --muted:#5C6E7B;
+  --line:#E7DCC8;
+  --line-dark:rgba(255,255,255,.14);
+  --shadow:0 24px 60px rgba(10,28,46,.18);
+  --radius:20px;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'Mulish',sans-serif;color:var(--ink);background:var(--ivory);line-height:1.6;font-size:17px;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{text-decoration:none;color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+h1,h2,h3,.serif{font-family:'Newsreader',serif;font-weight:500;line-height:1.15;color:var(--deep)}
+h1 em,h2 em{font-style:italic;color:var(--coral)}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:12.5px;font-weight:800;letter-spacing:.18em;text-transform:uppercase;color:var(--coral)}
+.eyebrow::before{content:"";width:34px;height:1.5px;background:var(--coral)}
+.btn{display:inline-flex;align-items:center;gap:10px;background:var(--coral);color:#fff;font-weight:800;font-size:16px;padding:16px 28px;border-radius:999px;border:none;cursor:pointer;transition:transform .2s ease, box-shadow .2s ease;box-shadow:0 14px 30px rgba(242,109,79,.35)}
+.btn:hover{transform:translateY(-2px);box-shadow:0 18px 36px rgba(242,109,79,.42)}
+.btn svg{width:20px;height:20px;flex:none}
+.btn.ghost{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.45);box-shadow:none}
+.btn.ghost:hover{border-color:#fff}
+section{padding:96px 0}
+.sec-head{max-width:720px;margin-bottom:52px}
+.sec-head h2{font-size:clamp(32px,4.4vw,46px);margin:16px 0 14px}
+.sec-head p{color:var(--muted);font-size:18px}
+
+/* Header */
+header{position:fixed;top:0;left:0;right:0;z-index:60;background:rgba(10,28,46,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--line-dark)}
+.header-in{display:flex;align-items:center;justify-content:space-between;gap:20px;height:76px}
+.brand{display:flex;align-items:center;gap:14px;color:#fff}
+.brand-mark{width:46px;height:46px;border-radius:13px;background:var(--panel);border:1px solid var(--line-dark);display:flex;align-items:center;justify-content:center;font-family:'Newsreader',serif;font-size:19px;font-weight:600;color:var(--coral-soft)}
+.brand-name{font-family:'Newsreader',serif;font-size:20px;line-height:1.1;color:#fff}
+.brand-sub{font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,.62);font-weight:700}
+nav.main{display:flex;gap:30px}
+nav.main a{color:rgba(255,255,255,.82);font-weight:600;font-size:15px}
+nav.main a:hover{color:#fff}
+.header-cta{display:inline-flex;align-items:center;gap:9px;background:var(--coral);color:#fff;font-weight:800;font-size:15px;padding:12px 22px;border-radius:999px}
+.header-cta svg{width:18px;height:18px}
+@media(max-width:900px){nav.main{display:none}}
+@media(max-width:520px){.header-cta span{display:none}.header-cta{padding:12px 14px}}
+
+/* Hero */
+.hero{background:radial-gradient(900px 480px at 85% -10%, rgba(242,109,79,.28), transparent 60%), radial-gradient(700px 500px at -10% 110%, rgba(18,49,78,.9), transparent 60%), var(--deep);color:#fff;padding:172px 0 104px;position:relative;overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:center}
+.hero .eyebrow{color:var(--coral-soft)}
+.hero h1{color:#fff;font-size:clamp(42px,5.6vw,64px);margin:20px 0 18px}
+.hero h1 em{color:var(--coral-soft)}
+.hero-sub{font-size:21px;font-weight:700;color:#fff;max-width:520px}
+.hero p.lead{color:rgba(255,255,255,.76);font-size:18px;max-width:520px;margin:14px 0 32px}
+.hero-actions{display:flex;flex-wrap:wrap;gap:16px;align-items:center}
+.microcopy{font-size:14px;color:rgba(255,255,255,.62);margin-top:16px}
+.pills{display:flex;flex-wrap:wrap;gap:10px;margin-top:36px}
+.pill{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line-dark);background:rgba(255,255,255,.05);color:#fff;font-size:14px;font-weight:700;padding:9px 16px;border-radius:999px}
+.pill i{width:7px;height:7px;border-radius:50%;background:var(--coral);display:block}
+.hero-card{background:linear-gradient(160deg, var(--panel), var(--deep-2));border:1px solid var(--line-dark);border-radius:26px;padding:36px;box-shadow:var(--shadow)}
+.hero-card .hc-eyebrow{font-size:12px;font-weight:800;letter-spacing:.18em;text-transform:uppercase;color:var(--coral-soft)}
+.hero-card h3{color:#fff;font-size:27px;margin:14px 0 12px}
+.hero-card p{color:rgba(255,255,255,.74);font-size:16px}
+.hero-card ul{list-style:none;margin:22px 0 28px;display:grid;gap:13px}
+.hero-card li{display:flex;gap:11px;color:rgba(255,255,255,.88);font-size:15.5px;font-weight:600}
+.hero-card li svg{width:19px;height:19px;flex:none;color:var(--coral-soft);margin-top:3px}
+@media(max-width:940px){.hero-grid{grid-template-columns:1fr}}
+
+/* Momento */
+.momento{background:var(--paper)}
+.momento-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.momento h2{font-size:clamp(32px,4.4vw,46px);margin:16px 0 16px}
+.momento p{color:var(--muted);font-size:18px;margin-bottom:16px}
+.momento-panel{background:var(--coral-pale);border:1px solid #F6D5CB;border-radius:26px;padding:38px}
+.momento-panel h3{font-size:25px;margin-bottom:12px}
+.momento-panel p{font-size:16.5px;color:#6d4a3e}
+.momento-panel .btn{margin-top:22px}
+@media(max-width:900px){.momento-grid{grid-template-columns:1fr}}
+
+/* Dor */
+.dor-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.dor-card{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:34px 30px}
+.dor-card .icon{width:52px;height:52px;border-radius:16px;background:var(--coral-pale);color:var(--coral);display:flex;align-items:center;justify-content:center;margin-bottom:20px}
+.dor-card .icon svg{width:26px;height:26px}
+.dor-card h3{font-size:22px;margin-bottom:10px}
+.dor-card p{color:var(--muted);font-size:16px}
+.dor-close{margin-top:40px;display:flex;flex-wrap:wrap;gap:18px;align-items:center;justify-content:space-between;background:var(--deep);border-radius:var(--radius);padding:30px 34px;color:#fff}
+.dor-close p{font-family:'Newsreader',serif;font-size:23px;max-width:560px}
+@media(max-width:900px){.dor-grid{grid-template-columns:1fr}}
+
+/* Frentes */
+.frentes{background:var(--paper)}
+.frente-row{display:grid;grid-template-columns:110px 1fr auto;gap:28px;align-items:center;padding:34px 8px;border-top:1px solid var(--line)}
+.frente-row:last-child{border-bottom:1px solid var(--line)}
+.frente-num{font-family:'Newsreader',serif;font-size:52px;color:var(--coral);opacity:.85;line-height:1}
+.frente-row h3{font-size:25px;margin-bottom:6px;display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.frente-row p{color:var(--muted);font-size:16.5px;max-width:640px}
+.badge{font-family:'Mulish',sans-serif;font-size:11.5px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;background:var(--coral);color:#fff;padding:6px 12px;border-radius:999px}
+.frente-arrow{width:46px;height:46px;border-radius:50%;border:1.5px solid var(--line);display:flex;align-items:center;justify-content:center;color:var(--deep);transition:all .2s}
+a.frente-row:hover .frente-arrow{background:var(--coral);border-color:var(--coral);color:#fff}
+.frente-arrow svg{width:20px;height:20px}
+@media(max-width:700px){.frente-row{grid-template-columns:64px 1fr}.frente-num{font-size:36px}.frente-arrow{display:none}}
+
+/* Sobre */
+.sobre{background:var(--deep);color:#fff}
+.sobre-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:64px;align-items:center}
+.sobre-photo{position:relative;max-width:430px}
+.arch{border-radius:290px 290px 26px 26px;overflow:hidden;border:1px solid var(--line-dark);box-shadow:var(--shadow);aspect-ratio:545/1005;background:var(--panel)}
+.arch img{width:100%;height:100%;object-fit:cover}
+.sobre-photo::before{content:"";position:absolute;inset:-16px auto auto -16px;width:120px;height:120px;border-radius:50%;background:rgba(242,109,79,.25);filter:blur(6px);z-index:0}
+.float-card{position:absolute;background:#fff;color:var(--ink);border-radius:16px;box-shadow:0 18px 40px rgba(0,0,0,.28);padding:15px 19px;display:flex;align-items:center;gap:12px;z-index:2}
+.float-card .fc-icon{width:40px;height:40px;border-radius:12px;background:var(--coral-pale);color:var(--coral);display:flex;align-items:center;justify-content:center;flex:none}
+.float-card .fc-icon svg{width:21px;height:21px}
+.float-card b{display:block;font-size:15.5px;line-height:1.25}
+.float-card small{color:var(--muted);font-size:13px;font-weight:600}
+.fc-1{top:52px;right:-38px}
+.fc-2{bottom:44px;left:-38px}
+.sobre .eyebrow{color:var(--coral-soft)}
+.sobre h2{color:#fff;font-size:clamp(32px,4.4vw,46px);margin:16px 0 18px}
+.sobre h2 em{color:var(--coral-soft)}
+.sobre p{color:rgba(255,255,255,.78);font-size:17.5px;margin-bottom:16px}
+.sobre-panel{margin-top:28px;background:rgba(255,255,255,.05);border:1px solid var(--line-dark);border-radius:18px;padding:26px 28px}
+.sobre-panel h3{color:#fff;font-size:21px;margin-bottom:8px}
+.sobre-panel p{font-size:16px;margin:0}
+@media(max-width:940px){.sobre-grid{grid-template-columns:1fr}.sobre-photo{margin:0 auto}.fc-1{right:-6px}.fc-2{left:-6px}}
+
+/* Diferenciais */
+.dif-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:24px}
+.dif-card{display:flex;gap:20px;background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:30px}
+.dif-card .icon{width:52px;height:52px;flex:none;border-radius:16px;background:var(--deep);color:var(--coral-soft);display:flex;align-items:center;justify-content:center}
+.dif-card .icon svg{width:26px;height:26px}
+.dif-card h3{font-size:21px;margin-bottom:8px}
+.dif-card p{color:var(--muted);font-size:16px}
+@media(max-width:820px){.dif-grid{grid-template-columns:1fr}}
+
+/* Passos */
+.passos{background:var(--paper)}
+.passos-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
+.passo{border-top:2px solid var(--coral);padding-top:22px}
+.passo .p-num{font-family:'Newsreader',serif;font-size:19px;color:var(--coral);font-style:italic}
+.passo h3{font-size:21px;margin:8px 0 8px}
+.passo p{color:var(--muted);font-size:15.5px}
+@media(max-width:940px){.passos-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:540px){.passos-grid{grid-template-columns:1fr}}
+
+/* FAQ */
+.faq-list{max-width:820px}
+.faq-item{background:var(--paper);border:1px solid var(--line);border-radius:16px;margin-bottom:14px;overflow:hidden}
+.faq-item summary{list-style:none;cursor:pointer;padding:24px 28px;font-family:'Newsreader',serif;font-size:20.5px;color:var(--deep);display:flex;justify-content:space-between;align-items:center;gap:16px}
+.faq-item summary::-webkit-details-marker{display:none}
+.faq-item summary .plus{flex:none;width:34px;height:34px;border-radius:50%;background:var(--coral-pale);color:var(--coral);display:flex;align-items:center;justify-content:center;font-family:'Mulish',sans-serif;font-weight:800;font-size:19px;transition:transform .25s}
+.faq-item[open ] summary .plus{transform:rotate(45deg)}
+.faq-item .faq-body{padding:0 28px 26px;color:var(--muted);font-size:16.5px}
+
+/* Contato */
+.contato{background:var(--deep);color:#fff}
+.contato-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:start}
+.contato .eyebrow{color:var(--coral-soft)}
+.contato h2{color:#fff;font-size:clamp(32px,4.4vw,44px);margin:16px 0 16px}
+.contato h2 em{color:var(--coral-soft)}
+.contato p{color:rgba(255,255,255,.76);font-size:17.5px;margin-bottom:18px}
+.contato-card{background:rgba(255,255,255,.05);border:1px solid var(--line-dark);border-radius:18px;padding:26px 28px;margin-top:26px}
+.contato-card .row{display:flex;gap:14px;align-items:flex-start;padding:12px 0;border-bottom:1px solid var(--line-dark)}
+.contato-card .row:last-child{border-bottom:none}
+.contato-card .row svg{width:22px;height:22px;color:var(--coral-soft);flex:none;margin-top:3px}
+.contato-card b{display:block;font-size:16px}
+.contato-card small{color:rgba(255,255,255,.62);font-size:14px}
+form{background:var(--paper);border-radius:24px;padding:38px;color:var(--ink);box-shadow:var(--shadow)}
+form h3{font-size:25px;margin-bottom:6px}
+form p{color:var(--muted);font-size:15.5px;margin-bottom:24px}
+.field{margin-bottom:18px}
+.field label{display:block;font-weight:800;font-size:14px;margin-bottom:8px;color:var(--deep)}
+.field input,.field select,.field textarea{width:100%;border:1.5px solid var(--line);border-radius:13px;padding:14px 16px;font-family:'Mulish',sans-serif;font-size:16px;background:#fff;color:var(--ink);outline:none;transition:border-color .2s}
+.field input:focus,.field select:focus,.field textarea:focus{border-color:var(--coral)}
+.field textarea{resize:vertical;min-height:104px}
+form .btn{width:100%;justify-content:center}
+.form-note{font-size:13.5px;color:var(--muted);text-align:center;margin-top:14px}
+.contato form p{color:var(--muted)}
+.contato form .form-note{color:var(--muted)}
+@media(max-width:520px){.brand-name{font-size:17px}.brand-sub{font-size:10px;letter-spacing:.08em}}
+@media(max-width:940px){.contato-grid{grid-template-columns:1fr}}
+
+/* Footer */
+footer{background:#071422;color:rgba(255,255,255,.72);padding:56px 0 40px}
+.footer-grid{display:flex;flex-wrap:wrap;gap:28px;justify-content:space-between;align-items:flex-start}
+footer .brand-name{color:#fff}
+footer p{font-size:15px;max-width:420px}
+footer nav{display:flex;gap:24px;flex-wrap:wrap}
+footer nav a{font-size:15px;font-weight:600}
+footer nav a:hover{color:#fff}
+.footer-bottom{border-top:1px solid var(--line-dark);margin-top:36px;padding-top:24px;font-size:13.5px;color:rgba(255,255,255,.45);display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between}
+
+/* WhatsApp flutuante */
+.wa-float{position:fixed;right:22px;bottom:22px;z-index:70;width:60px;height:60px;border-radius:50%;background:#25D366;display:flex;align-items:center;justify-content:center;box-shadow:0 14px 32px rgba(37,211,102,.45);transition:transform .2s}
+.wa-float:hover{transform:translateY(-3px)}
+.wa-float svg{width:30px;height:30px;fill:#fff}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap header-in">
+    <a class="brand" href="#inicio">
+      <span class="brand-mark">AC</span>
+      <span>
+        <span class="brand-name">Dra. Amanda Cavalini</span><br>
+        <span class="brand-sub">Implantodontia · Londrina/PR</span>
+      </span>
+    </a>
+    <nav class="main">
+      <a href="#frentes">Frentes</a>
+      <a href="#sobre">Sobre</a>
+      <a href="#duvidas">Dúvidas</a>
+      <a href="#contato">Contato</a>
+    </nav>
+    <a class="header-cta" href="https://wa.me/5543991901473?text=Ol%C3%A1%2C%20Dra.%20Amanda!%20Quero%20agendar%20uma%20avalia%C3%A7%C3%A3o%20de%20implantes." target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/></svg>
+      <span>Agendar avaliação</span>
+    </a>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="inicio">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow">Implantodontia em Londrina · PR</span>
+      <h1>Volte a sorrir com <em>segurança</em> em cada etapa.</h1>
+      <p class="hero-sub">Implantes dentários com avaliação cuidadosa e um plano feito para o seu caso.</p>
+      <p class="lead">A Dra. Amanda Cavalini atende pessoalmente em Londrina/PR, do primeiro exame ao acompanhamento final. Você entende cada etapa antes de decidir, sem pressa e sem surpresas.</p>
+      <div class="hero-actions">
+        <a class="btn" href="https://wa.me/5543991901473?text=Ol%C3%A1%2C%20Dra.%20Amanda!%20Quero%20agendar%20uma%20avalia%C3%A7%C3%A3o%20de%20implantes." target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/></svg>
+          Agendar minha avaliação
+        </a>
+        <a class="btn ghost" href="#frentes">Conhecer as frentes</a>
+      </div>
+      <p class="microcopy">Você fala direto com a Dra. Amanda, sem intermediários.</p>
+      <div class="pills">
+        <span class="pill"><i></i>CRO/PR 25931</span>
+        <span class="pill"><i></i>Londrina/PR</span>
+        <span class="pill"><i></i>Implantodontia</span>
+      </div>
+    </div>
+    <aside class="hero-card">
+      <span class="hc-eyebrow">Agenda de fim de ano</span>
+      <h3>Campanha de fim de ano <em style="color:var(--coral-soft)">no ar</em></h3>
+      <p>A agenda de fim de ano está aberta para avaliações de implantes. É o momento de dar o primeiro passo e entender, com calma, o que o seu caso precisa.</p>
+      <ul>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Avaliação completa antes de qualquer decisão</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Plano de tratamento explicado etapa por etapa</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Atendimento direto com a Dra. Amanda</li>
+      </ul>
+      <a class="btn" href="https://wa.me/5543991901473?text=Ol%C3%A1%2C%20Dra.%20Amanda!%20Quero%20saber%20mais%20sobre%20a%20campanha%20de%20fim%20de%20ano." target="_blank" rel="noopener">Perguntar sobre a campanha</a>
+    </aside>
+  </div>
+</section>
+
+<!-- MOMENTO -->
+<section class="momento">
+  <div class="wrap momento-grid">
+    <div>
+      <span class="eyebrow">Momento de agir</span>
+      <h2>O fim de ano é um bom momento para <em>cuidar do sorriso</em></h2>
+      <p>Muita gente passa o ano adiando o tratamento por não saber por onde começar. A avaliação é justamente esse começo: um exame cuidadoso, uma conversa franca e um plano claro para o seu caso.</p>
+      <p>Com a campanha de fim de ano no ar, a Dra. Amanda abriu a agenda para novas avaliações de implantes em Londrina/PR.</p>
+    </div>
+    <div class="momento-panel">
+      <h3>Por que começar pela avaliação?</h3>
+      <p>Porque cada boca tem uma história. Na avaliação, a Dra. Amanda examina o seu caso, ouve o que você espera do tratamento e só então apresenta o caminho possível, com as etapas explicadas uma a uma.</p>
+      <a class="btn" href="https://wa.me/5543991901473?text=Ol%C3%A1%2C%20Dra.%20Amanda!%20Quero%20agendar%20uma%20avalia%C3%A7%C3%A3o." target="_blank" rel="noopener">Quero minha avaliação</a>
+    </div>
+  </div>
+</section>
+
+<!-- DOR -->
+<section>
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Dor e empatia</span>
+      <h2>Conviver com a falta de um dente <em>pesa</em> no dia a dia</h2>
+      <p>Não é só estética. A ausência de um ou mais dentes muda a forma de sorrir, de comer e até de conversar.</p>
+    </div>
+    <div class="dor-grid">
+      <article class="dor-card">
+        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M8.5 15.5c1 1.2 2.2 1.8 3.5 1.8s2.5-.6 3.5-1.8"/><path d="M9 9.6h.01M15 9.6h.01" stroke-width="2.4"/></svg></div>
+        <h3>Sorrir sem segurança</h3>
+        <p>Esconder o sorriso nas fotos, cobrir a boca ao rir, evitar conversas de perto. Com o tempo, o que era um detalhe vira um incômodo constante.</p>
+      </article>
+      <article class="dor-card">
+        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.5c1.8 0 2.6 1.1 4 1.1 1.9 0 3 1.5 3 3.4 0 3.9-2.2 5.4-3 8.4-.4 1.6-.8 4.1-2.2 4.1-1.2 0-1.3-1.6-1.8-1.6s-.6 1.6-1.8 1.6c-1.4 0-1.8-2.5-2.2-4.1C6.2 13.4 5 11.9 5 8c0-1.9 1.1-3.4 3-3.4 1.4 0 2.2-1.1 4-1.1z"/></svg></div>
+        <h3>Mastigar com cuidado</h3>
+        <p>Evitar alimentos mais firmes, mastigar só de um lado, sentir desconforto ao comer. A falta de um dente sobrecarrega os outros e limita o prazer à mesa.</p>
+      </article>
+      <article class="dor-card">
+        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg></div>
+        <h3>Adiar por não saber o começo</h3>
+        <p>Sem saber qual é o primeiro passo, o tratamento fica sempre para depois. A avaliação existe para isso: transformar a dúvida em um plano concreto.</p>
+      </article>
+    </div>
+    <div class="dor-close">
+      <p>O primeiro passo é uma conversa. O resto, a gente planeja junto.</p>
+      <a class="btn" href="https://wa.me/5543991901473?text=Ol%C3%A1%2C%20Dra.%20Amanda!%20Quero%20dar%20o%20primeiro%20passo%20e%20agendar%20uma%20avalia%C3%A7%C3%A3o." target="_blank" rel="noopener">Dar o primeiro passo</a>
+    </div>
+  </div>
+</section>
+
+<!-- FRENTES -->
+<section class="frentes" id="frentes">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Frentes de atendimento</span>
+      <h2>Um cuidado completo em <em>implantodontia</em></h2>
+      <p>Da avaliação ao acompanhamento, todas as frentes são conduzidas pessoalmente pela Dra. Amanda Cavalini.</p>
+    </div>
+    <div>
+      <a class="frente-row" href="https://wa.me/5543991901473?text=Ol%C3%A1%2C%20Dra.%20Amanda!%20Quero%20saber%20mais%20sobre%20implantes%20dent%C3%A1rios." target="_blank" rel="noopener">
+        <span class="frente-num">01</span>
+        <span>
+          <h3>Implantes dentários <span class="badge">Frente principal</span></h3>
+          <p>A frente central do atendimento: devolver função e estética a quem perdeu um ou mais dentes, com planejamento individual para cada caso.</p>
+        </span>
+        <span class="frente-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </a>
+      <a class="frente-row" href="https://wa.me/5543991901473?text=Ol%C3%A1%2C%20Dra.%20Amanda!%20Quero%20saber%20mais%20sobre%20reabilita%C3%A7%C3%A3o%20sobre%20implantes." target="_blank" rel="noopener">
+        <span class="frente-num">02</span>
+        <span>
+          <h3>Reabilitação sobre implantes</h3>
+          <p>A etapa que completa o tratamento: a prótese sobre o implante, pensada para mastigar bem, falar com naturalidade e sorrir sem receio.</p>
+        </span>
+        <span class="frente-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </a>
+      <a class="frente-row" href="https://wa.me/5543991901473?text=Ol%C3%A1%2C%20Dra.%20Amanda!%20Quero%20agendar%20uma%20avalia%C3%A7%C3%A3o%20e%20receber%20meu%20plano%20de%20tratamento." target="_blank" rel="noopener">
+        <span class="frente-num">03</span>
+        <span>
+          <h3>Avaliação e plano de tratamento</h3>
+          <p>O ponto de partida de tudo: exame cuidadoso do seu caso e um plano com etapas, tempos e cuidados explicados antes de qualquer decisão.</p>
+        </span>
+        <span class="frente-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </a>
+      <a class="frente-row" href="https://wa.me/5543991901473?text=Ol%C3%A1%2C%20Dra.%20Amanda!%20Quero%20saber%20como%20funciona%20o%20acompanhamento%20p%C3%B3s-tratamento." target="_blank" rel="noopener">
+        <span class="frente-num">04</span>
+        <span>
+          <h3>Acompanhamento pós-tratamento</h3>
+          <p>O cuidado continua depois da conclusão: revisões e orientações para manter o resultado e a saúde da boca ao longo do tempo.</p>
+        </span>
+        <span class="frente-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </a>
+      <a class="frente-row" href="https://wa.me/5543991901473?text=Ol%C3%A1%2C%20Dra.%20Amanda!%20Quero%20agendar%20um%20hor%C3%A1rio." target="_blank" rel="noopener">
+        <span class="frente-num">05</span>
+        <span>
+          <h3>Agendamento pelo WhatsApp</h3>
+          <p>Sem formulários complicados e sem espera em linha: você chama no WhatsApp e agenda direto com a Dra. Amanda.</p>
+        </span>
+        <span class="frente-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- SOBRE -->
+<section class="sobre" id="sobre">
+  <div class="wrap sobre-grid">
+    <div class="sobre-photo">
+      <div class="arch"><img src="foto-amanda.svg" alt="Dra. Amanda Cavalini, dentista em Londrina/PR"></div>
+      <div class="float-card fc-1">
+        <span class="fc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="9" r="6"/><path d="m8.8 14-1.3 7 4.5-2.6L16.5 21l-1.3-7"/></svg></span>
+        <span><b>CRO/PR 25931</b><small>Registro profissional</small></span>
+      </div>
+      <div class="float-card fc-2">
+        <span class="fc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7.5-5.6-7.5-11A7.5 7.5 0 0 1 12 2.5 7.5 7.5 0 0 1 19.5 10c0 5.4-7.5 11-7.5 11z"/><circle cx="12" cy="10" r="2.8"/></svg></span>
+        <span><b>Londrina/PR</b><small>Atendimento presencial</small></span>
+      </div>
+    </div>
+    <div>
+      <span class="eyebrow">Sobre a Dra. Amanda</span>
+      <h2>Atendimento solo, direto e <em>sem pressa</em></h2>
+      <p>A Dra. Amanda Cavalini é cirurgiã dentista em Londrina/PR, com atendimento dedicado à implantodontia. Quem procura o consultório fala com ela do início ao fim: na avaliação, no planejamento, no tratamento e nas revisões.</p>
+      <p>Nada é decidido no impulso. Antes de qualquer etapa, você recebe a explicação do que será feito, por que será feito e o que esperar de cada fase do tratamento.</p>
+      <div class="sobre-panel">
+        <h3>Uma relação de confiança</h3>
+        <p>Cuidar de um sorriso é também sobre confiança. Por isso, cada paciente é recebido pessoalmente, com tempo para perguntar, entender e decidir no seu ritmo.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- DIFERENCIAIS -->
+<section>
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Diferenciais</span>
+      <h2>Por que tratar com a <em>Dra. Amanda</em></h2>
+    </div>
+    <div class="dif-grid">
+      <article class="dif-card">
+        <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4.5 20.5c1.4-3.4 4.2-5 7.5-5s6.1 1.6 7.5 5"/></svg></span>
+        <div>
+          <h3>Atendimento solo e direto</h3>
+          <p>Você é atendido pela própria Dra. Amanda em todas as etapas, sem rodízio de profissionais e sem precisar repetir sua história a cada visita.</p>
+        </div>
+      </article>
+      <article class="dif-card">
+        <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4.5"/><circle cx="12" cy="12" r="1" fill="currentColor"/></svg></span>
+        <div>
+          <h3>Foco em implantodontia</h3>
+          <p>O atendimento é dedicado a implantes dentários: avaliação, cirurgia, reabilitação e acompanhamento pensados como um único caminho.</p>
+        </div>
+      </article>
+      <article class="dif-card">
+        <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4.5V3h6v1.5M9 10h6M9 14h6M9 18h4"/></svg></span>
+        <div>
+          <h3>Plano antes da decisão</h3>
+          <p>Nenhuma decisão é tomada sem plano. Você primeiro entende o diagnóstico, as etapas e os tempos envolvidos. Só depois decide, com calma.</p>
+        </div>
+      </article>
+      <article class="dif-card">
+        <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.5 8.5 0 0 1-12.4 7.5L3 21l2-5.6A8.5 8.5 0 1 1 21 11.5z"/><path d="M8.8 10.2c.6 2.4 3.5 5.3 6 6l1.7-1.7 2.3 1.1c-.3 1.2-1.2 1.9-2.4 1.7-3.9-.6-8.3-5-8.9-8.9-.2-1.2.5-2.1 1.7-2.4l1.1 2.3-1.5 1.9z" fill="currentColor" stroke="none"/></svg></span>
+        <div>
+          <h3>Agendamento simples</h3>
+          <p>Tudo começa por uma mensagem no WhatsApp. Sem burocracia, sem espera em linha e sem formulários longos para marcar sua avaliação.</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- PASSOS -->
+<section class="passos">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Como funciona</span>
+      <h2>Do primeiro contato ao <em>sorriso pronto</em></h2>
+    </div>
+    <div class="passos-grid">
+      <div class="passo">
+        <span class="p-num">Passo 01</span>
+        <h3>Chama no WhatsApp</h3>
+        <p>Você envia uma mensagem e conta, com suas palavras, o que está buscando. A Dra. Amanda responde pessoalmente.</p>
+      </div>
+      <div class="passo">
+        <span class="p-num">Passo 02</span>
+        <h3>Avaliação</h3>
+        <p>No consultório em Londrina/PR, ela examina o seu caso e ouve suas expectativas com atenção.</p>
+      </div>
+      <div class="passo">
+        <span class="p-num">Passo 03</span>
+        <h3>Plano de tratamento</h3>
+        <p>Você recebe o plano completo, com etapas e tempos explicados, e decide sem pressa.</p>
+      </div>
+      <div class="passo">
+        <span class="p-num">Passo 04</span>
+        <h3>Acompanhamento</h3>
+        <p>Durante e depois do tratamento, as revisões mantêm o resultado sob cuidado contínuo.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="duvidas">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Dúvidas frequentes</span>
+      <h2>Perguntas de quem está <em>começando</em></h2>
+    </div>
+    <div class="faq-list">
+      <details class="faq-item">
+        <summary>O que é um implante dentário?<span class="plus">+</span></summary>
+        <div class="faq-body">O implante dentário é uma estrutura colocada no osso para substituir a raiz de um dente perdido. Sobre ele, é fixada a prótese que devolve a aparência e a função do dente. É uma solução fixa, pensada caso a caso, e o resultado depende do planejamento e dos cuidados de cada paciente.</div>
+      </details>
+      <details class="faq-item">
+        <summary>A avaliação é o primeiro passo?<span class="plus">+</span></summary>
+        <div class="faq-body">Sim. Antes de qualquer tratamento, a Dra. Amanda faz a avaliação do seu caso: examina a boca, entende o seu histórico e ouve o que você espera. Só a partir daí ela apresenta o plano de tratamento, com as etapas explicadas para você decidir com segurança.</div>
+      </details>
+      <details class="faq-item">
+        <summary>Quanto tempo dura um tratamento com implantes?<span class="plus">+</span></summary>
+        <div class="faq-body">O tempo varia de pessoa para pessoa, porque depende das condições do osso, da cicatrização e das etapas do plano. Em geral, o tratamento acontece em fases, ao longo de alguns meses. Na avaliação, a Dra. Amanda explica o cronograma estimado para o seu caso, sem promessas de prazo.</div>
+      </details>
+      <details class="faq-item">
+        <summary>Como sei as condições da campanha de fim de ano?<span class="plus">+</span></summary>
+        <div class="faq-body">A campanha de fim de ano está no ar e a agenda para avaliações está aberta. As condições são apresentadas diretamente pela Dra. Amanda no WhatsApp, depois que ela entende o que você precisa. É só chamar e perguntar sobre a campanha.</div>
+      </details>
+      <details class="faq-item">
+        <summary>Como faço para agendar?<span class="plus">+</span></summary>
+        <div class="faq-body">É simples: chame no WhatsApp pelo botão desta página ou pelo formulário abaixo. Você fala direto com a Dra. Amanda, escolhe o melhor horário para a avaliação e já tira as primeiras dúvidas na conversa.</div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- CONTATO -->
+<section class="contato" id="contato">
+  <div class="wrap contato-grid">
+    <div>
+      <span class="eyebrow">Contato</span>
+      <h2>Vamos conversar sobre o <em>seu sorriso</em></h2>
+      <p>Preencha o formulário ou chame direto no WhatsApp. A Dra. Amanda responde pessoalmente e agenda sua avaliação em Londrina/PR.</p>
+      <div class="contato-card">
+        <div class="row">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7.5-5.6-7.5-11A7.5 7.5 0 0 1 12 2.5 7.5 7.5 0 0 1 19.5 10c0 5.4-7.5 11-7.5 11z"/><circle cx="12" cy="10" r="2.8"/></svg>
+          <span><b>Atendimento em Londrina/PR</b><small>Consultório com agendamento pelo WhatsApp</small></span>
+        </div>
+        <div class="row">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/></svg>
+          <span><b>(43) 99190-1473</b><small>WhatsApp da Dra. Amanda</small></span>
+        </div>
+        <div class="row">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="9" r="6"/><path d="m8.8 14-1.3 7 4.5-2.6L16.5 21l-1.3-7"/></svg>
+          <span><b>CRO/PR 25931</b><small>Dra. Amanda Cavalini, cirurgiã dentista</small></span>
+        </div>
+      </div>
+    </div>
+    <form id="form-contato">
+      <h3>Agende sua avaliação</h3>
+      <p>Preencha e envie: a mensagem chega pronta no WhatsApp da Dra. Amanda.</p>
+      <div class="field">
+        <label for="f-nome">Seu nome</label>
+        <input id="f-nome" name="nome" type="text" placeholder="Como podemos te chamar?" required>
+      </div>
+      <div class="field">
+        <label for="f-tel">Seu telefone</label>
+        <input id="f-tel" name="telefone" type="tel" placeholder="(43) 90000-0000" required>
+      </div>
+      <div class="field">
+        <label for="f-assunto">Assunto</label>
+        <select id="f-assunto" name="assunto" required>
+          <option value="Implantes dentários">Implantes dentários</option>
+          <option value="Reabilitação sobre implantes">Reabilitação sobre implantes</option>
+          <option value="Avaliação e plano de tratamento">Avaliação e plano de tratamento</option>
+          <option value="Campanha de fim de ano">Campanha de fim de ano</option>
+          <option value="Outro assunto">Outro assunto</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="f-msg">Mensagem</label>
+        <textarea id="f-msg" name="mensagem" placeholder="Conte um pouco sobre o seu caso ou a sua dúvida."></textarea>
+      </div>
+      <button class="btn" type="submit">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/></svg>
+        Enviar pelo WhatsApp
+      </button>
+      <p class="form-note">Ao enviar, você será direcionado ao WhatsApp com a mensagem já preenchida.</p>
+    </form>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <span class="brand-name serif" style="font-size:22px">Dra. Amanda Cavalini</span>
+        <p style="margin-top:10px">Implantodontia em Londrina/PR. Avaliação, plano de tratamento e acompanhamento com atendimento solo e direto.</p>
+      </div>
+      <nav>
+        <a href="#frentes">Frentes</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#duvidas">Dúvidas</a>
+        <a href="#contato">Contato</a>
+      </nav>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Dra. Amanda Cavalini · CRO/PR 25931 · Londrina/PR</span>
+      <span>Atendimento com agendamento pelo WhatsApp</span>
+    </div>
+  </div>
+</footer>
+
+<a class="wa-float" href="https://wa.me/5543991901473?text=Ol%C3%A1%2C%20Dra.%20Amanda!%20Quero%20agendar%20uma%20avalia%C3%A7%C3%A3o." target="_blank" rel="noopener" aria-label="Falar no WhatsApp">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/></svg>
+</a>
+
+<script>
+document.getElementById('form-contato').addEventListener('submit', function (e) {
+  e.preventDefault();
+  var nome = document.getElementById('f-nome').value.trim();
+  var tel = document.getElementById('f-tel').value.trim();
+  var assunto = document.getElementById('f-assunto').value;
+  var msg = document.getElementById('f-msg').value.trim();
+  var texto = 'Olá, Dra. Amanda! Meu nome é ' + nome + '.';
+  texto += '\nTelefone: ' + tel;
+  texto += '\nAssunto: ' + assunto;
+  if (msg) { texto += '\nMensagem: ' + msg; }
+  var url = 'https://wa.me/5543991901473?text=' + encodeURIComponent(texto);
+  window.open(url, '_blank');
+});
+</script>
+</body>
+</html>
